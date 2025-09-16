@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>reinhack</title>
+    <style>
+     body {
+        margin: 0;
+        height: 100vh;
+        cursor: pointer;
+        position: relative;
+       }
+       .click-image{
+       position: absolute;
+       width: auto;
+       height: auto;
+       pointer-events: none;
+       }
+</style>
+</head>
+<body style="background-image:url('https://static.wikitide.net/bluearchivewiki/thumb/5/57/Memorial_Lobby_Koyuki.png/300px-Memorial_Lobby_Koyuki.png') ; background-size: auto;
+background-repeat: repeat;background-attachment: fixed;">
+<audio id="sound" src=""></audio>
+    <script>
+document.body.addEventListener("click",function(event){
+      let img = 
+      document.createElement("img");
+      img.src = "https://nihahahaha.org/images.jpg";
+      img.className = "click-image";
+      img.style.left = (event.pageX - 50) + "px";
+      img.style.top = (event.pageY - 50) + "px";
+      document.body.appendChild(img);
+      let sound = 
+      document.getElementById("sound");
+      sound.currentTime = 0;
+      sound.play();      
+});
+
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
